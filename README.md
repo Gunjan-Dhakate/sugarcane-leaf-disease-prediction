@@ -201,36 +201,24 @@ F1 = \frac{2 \times Precision \times Recall}{Precision + Recall}
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/sugarcane-disease-detection.git
-```
-
-Navigate to project directory:
-
-```bash
-cd sugarcane-disease-detection
-```
-
-Install dependencies:
-
-```bash
+git clone https://github.com/Gunjan-Dhakate/sugarcane-leaf-disease-prediction.git
+cd sugarcane-leaf-disease-prediction
 pip install -r requirements.txt
 ```
 
 ---
 
-## ▶️ Usage
+## ▶️ Usage & Interactive Dashboard
 
-Run the training script:
-
-```bash
-python train.py
-```
-
-Run prediction:
+Generate the benchmark HTML report, run tests, and launch the interactive Streamlit dashboard:
 
 ```bash
-python predict.py
+python src/disease_service.py
+pytest
+streamlit run dashboard.py
 ```
+- **Static HTML Output:** Open `reports/sugarcane_benchmark_dashboard.html` in any browser.
+- **Interactive Dashboard:** Run `streamlit run dashboard.py` to upload leaf images and inspect model benchmarks.
 
 ---
 
