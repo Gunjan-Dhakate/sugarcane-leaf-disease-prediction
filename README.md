@@ -1,5 +1,7 @@
 # 🌱 AI-Based Sugarcane Leaf Disease Detection and Classification
 
+##code link : https://colab.research.google.com/drive/1i4aNOj9fJ76onKuJk7lmGLJovUYhMVqx?usp=sharing
+
 ## 📌 Project Overview
 
 Sugarcane is one of the most important cash crops worldwide, contributing significantly to the agricultural economy. Early identification of leaf diseases is essential to prevent yield loss and improve crop productivity. This project presents an Artificial Intelligence and Machine Learning-based framework for automatic detection and classification of sugarcane leaf diseases using deep learning techniques.
